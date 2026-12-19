@@ -1,0 +1,20 @@
+# Negative Screenshot Checklist
+
+N01_InvalidEmail.png
+N02_DuplicateEmail.png
+N03_MissingFields.png
+N04_IncorrectPassword.png
+N05_UnregisteredEmail.png
+N06_UnauthenticatedDashboard.png
+N07_UserAdminDashboard.png
+N08_OtherUsersTicket.png
+N09_MissingTicketTitle.png
+N10_EmptyDescription.png
+N11_InvalidPriority.png
+N12_NonexistentTicketGET.png
+N13_NonexistentTicketPUT.png
+N14_NonexistentTicketDELETE.png
+N15_InvalidCategory.png
+N16_AfterLogout.png
+N17_UserAdminTicketUpdate.png
+N18_PublicAdminRegistration.png

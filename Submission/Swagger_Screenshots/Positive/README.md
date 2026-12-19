@@ -1,0 +1,19 @@
+# Positive Screenshot Checklist
+
+P01_Register.png
+P02_Login.png
+P03_UserDashboard.png
+P04_CreateTicket.png
+P05_GetPersonalTickets.png
+P06_GetIndividualTicket.png
+P07_PUTUpdate.png
+P08_PATCHUpdate.png
+P09_DeleteTicket.png
+P10_Logout.png
+P11_AdminLogin.png
+P12_AdminDashboard.png
+P13_GetAllUsers.png
+P14_GetAllTickets.png
+P15_AdminUpdateStatus.png
+P16_AdminUpdatePriority.png
+P17_AdminDeleteTicket.png
