@@ -106,12 +106,11 @@ Tests use an isolated in-memory SQLite database and FastAPI dependency overrides
 
 ## Swagger and screenshot evidence
 
-Screenshot folders are under `Submission/Swagger_Screenshots`. Screenshots must be captured from actual Swagger requests and show the executed response. Use browser developer tools Network/Storage views to verify session-cookie handling when required.
+Screenshot folders are under `Submission/Swagger_Screenshots`.
 
 ## Traceability
 
-`Submission/Scenario_Traceability/traceability.csv` maps all P01–P17, N01–N18, and E01–E06 scenarios to their screenshots, tests, and log events. N08 uses an authenticated cross-user request and expects 403. E01–E06 use controlled mocked failures; tests assert safe responses and actual ERROR entries in `logs/application.log`, without corrupting real application data. Review each row's notes for any evidence that still needs a fresh manual capture.
-
+`Submission/Scenario_Traceability/traceability.csv` maps all P01–P17, N01–N18, and E01–E06 scenarios to their screenshots, tests, and log events. E01–E06 use controlled mocked failures; tests assert safe responses and actual ERROR entries in `logs/application.log`.
 ## Error reference
 
 - 401: authentication required or invalid credentials
