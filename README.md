@@ -128,5 +128,3 @@ Screenshot folders are under `Submission/Swagger_Screenshots`. Screenshots must 
 - Seed an administrator.
 - Execute positive, negative, and exception checks.
 - Inspect `logs/application.log`.
-- Review every traceability row and recapture any screenshots marked stale.
-- Do not include `.env`, `venv/`, local database files, or cache folders in the submission archive.
